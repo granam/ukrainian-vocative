@@ -1,0 +1,39 @@
+{
+  "name": "granam/ukrainian-vocative",
+  "description": "Vocative of Ukrainian first names and patronymics: Олександр Петрович → Олександре Петровичу",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "ukrainian",
+    "vocative",
+    "кличний відмінок",
+    "salutation",
+    "name"
+  ],
+  "authors": [
+    {
+      "name": "Jaroslav Týc",
+      "email": "mail@jaroslavtyc.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Granam\\UkrainianVocative\\": "src"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Granam\\Tests\\UkrainianVocative\\": "tests/UkrainianVocative"
+    }
+  },
+  "require": {
+    "php": ">=8.2",
+    "ext-mbstring": "*"
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^2.1",
+    "phpunit/phpunit": "^11.5",
+    "rector/rector": "^2.0",
+    "symplify/easy-coding-standard": "^13.0"
+  }
+}
